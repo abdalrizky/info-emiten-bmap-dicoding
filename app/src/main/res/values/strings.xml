@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Info Emiten</string>
+    <string name="developer_name">Muhammad Abdal Rizky</string>
+    <string name="developer_email">rizky.muhammad425@gmail.com</string>
+    <string name="tahun_berdiri">Tahun Berdiri</string>
+    <string name="sektor">Sektor</string>
+    <string name="kode_saham">Kode Saham</string>
+    <string name="dummy_name">PT Telkom Indonesia (Persero) Tbk</string>
+    <string name="dummy_code">TLKM</string>
+    <string name="dummy_since">1965</string>
+    <string name="dummy_sector">Telekomunikasi</string>
+    <string name="dummy_description">Bank Syariah Indonesia (IDX: BRIS; disingkat BSI) adalah bank di Indonesia yang bergerak di bidang perbankan syariah. Bank ini diresmikan pada tanggal 1 Februari 2021 pukul 13.00 WIB atau bertepatan dengan tanggal 19 Jumadil Akhir 1442 H. Bank ini merupakan hasil penggabungan Bank Syariah Mandiri, BNI Syariah, dan BRI Syariah menjadi Satu. Bank Syariah Indonesia menjadi bank Syariah Milik HIMBARA (Himpunan Bank Milik Negara).  Bank ini memulai sejarahnya pada tanggal 3 Juli 1969 dengan nama PT Bank Djasa Arta dan berkantor pusat di Jalan Suniaradja no. 24B, Bandung. Pada tanggal 19 Desember 2007, bank ini resmi diakuisisi oleh Bank Rakyat Indonesia. Setelah mendapat izin usaha dari Bank Indonesia melalui surat no. 10/67/Kep.GBI/ DPG/2008 tertanggal 16 Oktober 2008, bank ini resmi beroperasi dengan nama PT Bank BRIsyariah pada tanggal 17 November 2008. Pada tahun 2009, unit usaha syariah dari Bank BRI resmi digabung ke dalam perusahaan ini. Pada tahun 2018, bank ini resmi melantai di Bursa Efek Indonesia. Pada tahun 2020, rencana penggabungan Bank Syariah Mandiri dan BNI Syariah ke dalam perusahaan ini disetujui oleh para pemegang sahamnya. Setelah mendapat izin dari OJK dengan Nomor: SR-3/PB.1/2021 tertanggal 27 Januari 2021, bank ini resmi beroperasi dengan nama \"PT Bank Syariah Indonesia Tbk\".</string>
+    <string name="share_message">Baca seputar saham %1s di aplikasi Info Emiten.</string>
+    <string name="deskripsi">Deskripsi</string>
+    <string name="bagikan">Bagikan</string>
+    <string name="profil">Profil</string>
+    <string name="profil_pengembang">Profil Pengembang</string>
+</resources>
